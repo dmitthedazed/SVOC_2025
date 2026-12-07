@@ -4,7 +4,9 @@
 
 Predicting how 5G networks allocate resources across apps with a random forest.
 
-Paper *Data Science Application in ICT* · Dmitrii Savin · FEI STU Bratislava
+Paper *Data Science Application in ICT* · Dmytrii Savin · FEI STU Bratislava
+
+**[svoc25.occaecat.tech](https://svoc25.occaecat.tech)**: the paper as a page, with interactive figures
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white&style=flat-square)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)](LICENSE)
@@ -70,7 +72,7 @@ paper/          LaTeX source of the paper
 
 ```bibtex
 @misc{savin2025svoc,
-  author = {Savin, Dmitrii},
+  author = {Savin, Dmytrii},
   title  = {Data Science Application in ICT: 5G Resource Allocation},
   year   = {2025},
   url    = {https://github.com/dmitthedazed/SVOC_2025}
